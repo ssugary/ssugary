@@ -26,6 +26,8 @@ i like working on **Computer Graphics** and **Image Processing** projects. (some
     *   A computer graphics course project which i REALLY LOVE SO MUCH.
 *   [**SVXE1**](https://github.com/ssugary/SVXE1.git) (i am really bad at naming things)
     *   A homemade Voxel Engine to play around with OpenGL stuff and procedural generation algorithms.
+*   [**GSSP**](https://github.com/ssugary/GSSP.git) (oh... acronyms again...)
+    *   A homemade 2D Gaussian Splatting algorithm that reconstruct (badly lmao) a PNG image. 
 
 ## languages and tools
 **Stuff I actually use:**
